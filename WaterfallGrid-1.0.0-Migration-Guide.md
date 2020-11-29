@@ -12,6 +12,40 @@ ScrollView {
 }
 ```
 
+**Hide Scroll Indicators**
+
+from:
+
+```swift
+WaterfallGrid(rectangles, content: RectangleView.init)
+.scrollOptions(showsIndicators: false)
+```
+
+to:
+
+```swift
+ScrollView(showsIndicators: false) {
+  WaterfallGrid(rectangles, content: RectangleView.init)
+}
+```
+
+**Horizontal Scroll Direction**
+
+from:
+
+```swift
+WaterfallGrid(rectangles, content: RectangleView.init)
+.scrollOptions(direction: .horizontal)
+```
+
+to:
+
+```swift
+ScrollView(.horizontal, showsIndicators: false) {
+  WaterfallGrid(rectangles, content: RectangleView.init)
+  .scrollOptions(direction: .horizontal)
+}
+```
 
 ### Padding
 
