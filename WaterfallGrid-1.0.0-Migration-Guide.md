@@ -1,6 +1,3 @@
-
-# WaterfallGrid 1.0.0 Migration Guide
-
 This guide is provided in order to ease the transition of existing applications using WaterfallGrid 0.x.x to the latest APIs, as well as explain the design and structure of new and changed functionality.
 
 ## Breaking API Changes
